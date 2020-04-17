@@ -4,7 +4,7 @@
 
 ### 問A
 
-* 問題: https://atcoder.jp/contests/abc153/tasks/abc152_a
+* 問題: https://atcoder.jp/contests/abc153/tasks/abc153_a
 
 * コード: https://github.com/showma0734/atcoder_beginner153/blob/master/A.rb
 
